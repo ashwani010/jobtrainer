@@ -1,0 +1,2 @@
+# jobtrainer
+AI job trainer
